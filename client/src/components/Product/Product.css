@@ -1,0 +1,116 @@
+/* ==========================================================================
+   SubTotal Page Component Styles
+   ========================================================================== */
+
+/* Container for an individual product item */
+.product {
+    display: flex;                          /* Uses flexbox for layout */
+    flex-direction: column;                 /* Stacks children vertically */
+    align-items: center;                    /* Centers children horizontally */
+    justify-content: flex-end;              /* Aligns children to the bottom of the container */
+    margin: 10px;                           /* Space around the product container */
+    padding: 20px;                          /* Space inside the container around content */
+    width: 100%;                            /* Takes full width available within its parent */
+    max-height: 400px;                      /* Maximum height the container can reach */
+    min-width: 100px;                       /* Minimum width the container will occupy */
+    background-color: white;              /* White background */
+    z-index: 1;                             /* Ensures the product is above other elements with a lower z-index */
+}
+
+/* Container specifically for the product's rating elements */
+.product__rating {
+    display: flex;                          /* Uses flexbox for aligning rating stars/text */
+}
+
+/* Styles for the main image within the product container */
+.product > img {
+    max-height: 200px;                      /* Maximum height for the image */
+    width: 100%;                            /* Image takes full width of its container */
+    object-fit: contain;                    /* Ensures the image is fully visible and scales within its bounds */
+    margin: 20px 0 0 15px;                  /* Adds space around the image */
+}
+
+/* Styles for the "add to basket" or similar button */
+.product > button {
+    background: #ff9f00;                        /* Orange background color */
+    border-color: #a88734 #9c7e31 #846a29;  /* Specific border colors for a 3D effect */
+    color: #111;                                /* Dark text color */
+    display: flex;                              /* Uses flexbox to center content (e.g., text/icon) inside the button */
+    align-items: center;                        /* Centers content vertically */
+    justify-content: center;                    /* Centers content horizontally */
+    height: 30px;                               /* Fixed height for the button */
+    padding: 0 20px;                            /* Padding for text spacing */
+    box-sizing: border-box;                     /* Ensures padding/border are included in width/height calculations */
+    border-radius: 0;                           /* Square corners */
+    margin-top: 20px;                           /* Space above the button */
+    border: 1px solid;                          /* Solid border */
+    transform: none;                            /* Resets any default transformations */
+    box-shadow: 3px 4px 0 0 #c7d8ed;          /* Subtle shadow for depth */
+    transition: background-color .3s,border-color .3s,color .3s; /* Smooth transition for hover effects */
+}
+
+/* Styles applied when the user hovers over the button */
+.product > button:hover{
+    background-color: #131921;  /* Darker background on hover (like Amazon's dark theme) */
+    color: white;               /* White text on hover */
+    box-shadow: none;             /* Removes shadow on hover for a pressed effect */
+}
+
+/* Styles for the price display */
+.product__price {
+    margin-top: 5px;               /* Space above the price */
+}
+
+/* Styles for the product information block (title, description) */
+.product__info {
+    height: 100px;                /* Fixed height for info area */
+    margin-bottom: 15px;          /* Space below the info block */
+}
+
+/*--------------------------------------------------------------------------
+  Responsive Media Query: Screens 800px and smaller (mobile/tablet view)
+  -------------------------------------------------------------------------- */
+@media screen and (max-width: 800px){
+    /* Adjustments for the product container on small screens */
+    .product {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+        margin: 5px;                    /* Smaller margin */
+        padding: 5px;                   /* Smaller padding */
+        width: 100%;
+        max-height: 200px;              /* Reduced max height */
+        min-width: 80px;                /* Reduced min width */
+        background-color: white;
+        z-index: 1;
+    }
+    
+    /* Adjustments for the rating container on small screens */
+    .product__rating {
+        display: flex;
+        margin-top: -18px;              /* Moves rating up */
+    }
+    
+    /* Adjustments for the image on small screens */
+    .product > img {
+        max-height: 50px;               /* Significantly reduced image height */
+        width: 100%;
+        object-fit: contain;
+        margin: 30px -10px 0 5px;       /* Adjusted margins for positioning */
+    }
+    
+    /* Adjustments for the button on small screens */
+    .product > button {
+        background: #ff9f00;
+        border-color: #a88734 #9c7e31 #846a29;
+        color: #111;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 30px;
+        padding: 0 20px;
+        box-sizing: border-box;
+        border-radius: 0;
+    }
+}

@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Login Page Component Styles
+   ========================================================================== */
+
+/* Styles for the main login container, spanning the full height of the viewport */
+.login {
+  background-color: white;    /* Sets the background to white */
+  height: 100vh;                /* Takes up 100% of the viewport height */
+  display: flex;                /* Uses flexbox for layout */
+  flex-direction: column;       /* Stacks elements vertically */
+  align-items: center;          /* Centers items horizontally within the container */
+}
+
+/* Container for the logo elements */
+.login__logo {
+  display: flex;                    /* Uses flexbox for the logo layout */
+  margin: 30px 0;                   /* Adds top and bottom margin */
+}
+
+/* Styles for the logo icon/image part */
+.login__logoImage {
+  color: #ff9f00;                   /* Sets the color to a specific orange */
+}
+
+/* Styles for the logo title text part */
+.login__logoTitle {
+  color: black;                     /* Sets the color to black */
+}
+
+/* Styles for the main form container where inputs and buttons reside */
+.login__container {
+  width: 300px;                      /* Fixed width for the form container */
+  height: fit-content;               /* Height adjusts to fit content */
+  display: flex;                     /* Uses flexbox */
+  flex-direction: column;            /* Stacks elements vertically */
+  border-radius: 5px;                /* Rounds the corners */
+  border: 1px solid lightgray;     /* Adds a light gray border */
+  padding: 20px;                     /* Adds internal padding */
+}
+
+/* Styles for the main heading within the form container */
+.login__container > h1 {
+  font-weight: 500;                 /* Sets a medium font weight */
+  margin-bottom: 20px;              /* Adds space below the heading */
+}
+
+/* Styles for the labels/headings associated with form inputs */
+.login__container > form > h5 {
+  margin-bottom: 5px;               /* Adds a small margin below the label */
+}
+
+/* Styles for the input fields within the form */
+.login__container > form > input {
+  height: 30px;                           /* Fixed height for inputs */
+  margin-bottom: 10px;                    /* Adds space below the input */
+  background-color: white;              /* Ensures background is white */
+  width: 98%;                             /* Width slightly less than 100% to account for border/padding */
+}
+
+/* Styles for the explanatory paragraph below the inputs */
+.login__container > p {
+  margin-top: 15px;                         /* Adds space above the paragraph */
+  font-size: 12px;                          /* Smaller font size */
+}
+
+/* Styles for the Sign In button */
+.login__signInButton {
+  background: #ff9f00;                          /* Orange background color */
+  border-radius: 2px;                             /* Slightly rounded corners */
+  width: 100%;                                    /* Full width */
+  height: 30px;                                   /* Fixed height */
+  border: 1px solid;                              /* Adds a solid border */
+  margin-top: 10px;                               /* Adds space above the button */
+  border-color: #a88734 #9c7e31 #846a29;    /* Gradient-like border colors for depth */
+}
+
+/* Styles for the Register button */
+.login__registerButton {
+  border-radius: 2px;           /* Slightly rounded corners */
+  width: 100%;                  /* Full width */
+  height: 30px;                 /* Fixed height */
+  border: 1px solid;            /* Adds a solid border */
+  margin-top: 10px;             /* Adds space above the button */
+  border-color: darkgray;     /* Dark gray border color */
+}

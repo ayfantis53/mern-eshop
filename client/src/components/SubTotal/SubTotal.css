@@ -1,0 +1,81 @@
+/* ==========================================================================
+   SubTotal Page Component Styles
+   ========================================================================== */
+
+/* Container for the subtotal section */
+.subtotal {
+    display: flex;                  /* Use flexbox for layout */
+    flex-direction: column;         /* Stack children vertically */
+    justify-content: space-between; /* Distribute space between items */
+    width: 300px;                   /* Fixed width for the subtotal box */
+    height: 100px;                  /* Fixed height for the subtotal box */
+    padding: 20px;                  /* Inner spacing */
+    background-color: #f3f3f3;    /* Light gray background */
+    border: 1px solid #dddddd;    /* Thin border around the box */
+    border-radius: 3px;             /* Slightly rounded corners */
+}
+
+/* Container for the gift option checkbox and text */
+.subtotal__gift {
+    display: flex;                  /* Use flexbox to align checkbox and text horizontally */
+    align-items: center;            /* Vertically center the items within this container */
+}
+
+/* Styles for the input element within the gift container (the checkbox) */
+.subtotal__gift > input {
+    margin-right: 5px;                          /* Add some space between the checkbox and the text/label */
+}
+
+/* Styles for the button within the subtotal container */
+.subtotal > button {
+    background: #ff9f00;                        /* Orange background color for the button */
+    border-radius: 2px;                           /* Slightly rounded corners for the button */
+    width: 100%;                                  /* Button takes the full width of its parent container */
+    height: 30px;                                 /* Fixed height for the button */
+    border: 1px solid;                            /* Solid border */
+    margin-top: 10px;                             /* Add space above the button */
+    border-color: #a88734 #9c7e31 #846a29; /* Gradient-like border colors for depth */
+    color: #111;                                /* Dark text color */
+}
+
+/*--------------------------------------------------------------------------
+  Responsive Media Query: Screens 800px and smaller
+  -------------------------------------------------------------------------- */
+@media screen and (max-width: 800px){
+    /* Adjustments for the subtotal container on smaller screens */
+    .subtotal {
+        display: flex;                          /* Maintain flexbox layout */
+        flex-direction: column;                 /* Stack children vertically */
+        justify-content: space-between;         /* Distribute space between items */
+        width: 100%;                            /* Make the subtotal box take the full width of the screen */
+        height: 50px;                           /* Reduced height for a more compact look */
+        padding: 10px;                          /* Reduced inner spacing */
+        background-color: #f3f3f3;            /* Light gray background */
+        border: 1px solid #dddddd;            /* Thin border around the box */
+        border-radius: 3px;                     /* Slightly rounded corners */
+    }
+
+    /* Container for the gift option checkbox and text */
+    .subtotal__gift {
+        display: flex;                  /* Maintain flexbox layout */
+        align-items: center;            /* Vertically center items */
+    }
+
+    /* Styles for the input element within the gift container (the checkbox) on smaller screens */
+    .subtotal__gift > input {
+        margin-right: 5px;                      /* Space between checkbox and text/label */
+        font-size: x-small;                     /* Smaller font size for text/label on smaller screens */
+    }
+
+    /* Styles for the button within the subtotal container on smaller screens */
+    .subtotal > button {
+        background: #ff9f00;                          /* Orange background color */
+        border-radius: 2px;                             /* Slightly rounded corners */
+        width: 100%;                                    /* Button takes the full width */
+        height: 30px;                                   /* Fixed height */
+        border: 1px solid;                              /* Solid border */
+        margin-top: 10px;                               /* Space above the button */
+        border-color: #a88734 #9c7e31 #846a29;   /* Gradient-like border colors */
+        color: #111;                                 /* Dark text color */
+    }
+}

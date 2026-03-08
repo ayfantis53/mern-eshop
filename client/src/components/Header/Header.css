@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Header Page Component Styles
+   ========================================================================== */
+
+/* General Header Styling */
+.header {
+    height: 60px;                   /* Sets the height of the header */
+    display: flex;                  /* Uses flexbox for layout */
+    align-items: center;            /* Vertically centers the items within the header */
+    background-color: #131921;    /* Sets the background color (dark blue/black) */
+    position: sticky;               /* Makes the header stick to the top when scrolling */
+    top: 0;                         /* Positions the header at the very top */
+    z-index: 100;                   /* Ensures the header is above other elements */
+}
+
+/* Header Logo Section */
+.header__logo {
+    display: flex;          /* Uses flexbox for logo items */
+    align-items: center;    /* Vertically centers logo items */
+    color: #ff9f00;       /* Sets text color (orange/amber) */
+    margin: 0 25px;         /* Adds margin around the logo */
+}
+
+.header__logoImage {
+    margin-right: 10px;     /* Adds space between the logo image and title */
+}
+
+.header__logoTitle {
+    text-decoration: none;  /* Removes underline from the link */
+    border: 0;              /* Removes any borders */
+    color: white;         /* Sets the text color to white */
+}
+
+/* Header Search Section */
+.header__search {
+    display: flex;          /* Uses flexbox for search items */
+    flex: 1;                /* Allows the search bar to grow and fill available space */
+    align-items: center;    /* Vertically centers search items */
+    border-radius: 24px;    /* Rounds the corners of the search container */
+    margin: 0 10px;         /* Adds margin around the search container */
+}
+
+.header__search:hover {
+    color:white;          /* Placeholder for hover effect (likely on children elements) */
+}
+
+.header__searchInput {
+    height: 12px;         /* Sets the height of the input field */
+    padding: 10px;        /* Adds padding inside the input field */
+    border: none;         /* Removes the default input border */
+    width: 100%;          /* Makes the input field take up the full width of its container */
+}
+
+.header__searchIcon {
+    padding: 5px;                 /* Adds padding around the search icon */
+    height: 22px !important;      /* Sets height for the icon, using !important for priority */
+    background-color: #ff9f00;  /* Sets the background color of the icon container */
+}
+
+/* Header Navigation Section */
+.header__nav {
+    display: flex;                 /* Uses flexbox for navigation items */
+    justify-content: space-evenly; /* Distributes items evenly with space around them */
+}
+
+.nav__item {
+    display: flex;          /* Uses flexbox for individual nav items (lines of text) */
+    flex-direction: column; /* Stacks text lines vertically */
+    margin-left: 10px;      /* Adds left margin */
+    margin-right: 10px;     /* Adds right margin */
+    color: white;         /* Sets the text color to white */
+}
+
+.header__nav :hover {
+    color: #ff9f00;       /* Changes color to orange on hover for any nav item */
+}
+
+.nav__itemLineOne {
+    font-size: 10px;      /* Sets font size for the first line of text */
+}
+
+.nav__itemLineTwo {
+    font-size: 13px;      /* Sets font size for the second line of text */
+    font-weight: 800;     /* Makes the second line of text bold */
+}
+
+/* Header Basket/Cart Section */
+.nav__itemBasket {
+    display: flex;        /* Uses flexbox for basket items (icon and count) */
+    align-items: center;  /* Vertically centers basket items */
+    color: white;       /* Sets the text/icon color to white */
+    margin-right: 50px;   /* Adds a large right margin */
+    margin-left: 10px;    /* Adds left margin */
+}
+
+.nav__basketCount {
+    margin-left: 10px;    /* Adds space between the basket icon and the count */
+    margin-right: 10px;   /* Adds space after the count */
+}
+
+/*--------------------------------------------------------------------------
+  Responsive Media Query: Screens 800px and smaller (mobile/tablet view)
+  -------------------------------------------------------------------------- */
+@media screen and (max-width: 800px){
+    .header {
+        height: 40px;       /* Adjusts header height for smaller screens */
+        display: flex;
+        align-items: center;
+        background-color: #131921;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        width: 103%;        /* Adjusts width (may cause horizontal scroll if not careful) */
+    }
+
+    .header__logo {
+        display: flex;
+        align-items: center;
+        color: #ff9f00;
+        margin: 0 10px;     /* Reduced margin */
+    }
+
+    .header__logoImage {
+        margin-right: 5px;  /* Reduced margin */
+        font-size: small;   /* Adjusts image/icon size if using text/font icon */
+    }
+
+    .header__logoTitle {
+        text-decoration: none;
+        border: 0;
+        color: white;
+        font-size: small;   /* Adjusts logo title font size */
+    }
+
+    .header__search {
+        display: flex;
+        flex: 1;
+        align-items: center;
+        border-radius: 24px;
+        margin: 0 10px;
+    }
+
+    .header__search:hover {
+        color:white;
+    }
+
+    .header__searchInput {
+        height: 12px;
+        padding: 10px;
+        border: none;
+        width: 100%;
+    }
+
+    .header__searchIcon {
+        padding: 5px;
+        height: 22px !important;
+        background-color: #ff9f00;
+    }
+
+    .header__nav {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .nav__item {
+        display: flex;
+        flex-direction: column;
+        margin-left: 5px;   /* Reduced margin */
+        margin-right: 5px;  /* Reduced margin */
+        color: white;
+    }
+
+    .header__nav :hover {
+        color: #ff9f00;
+    }
+
+    .nav__itemLineOne {
+        font-size: 10px;
+    }
+
+    .nav__itemLineTwo {
+        font-size: 8px;     /* Further reduced font size */
+        font-weight: 400;   /* Normal font weight */
+    }
+
+    .nav__itemBasket {
+        display: flex;
+        align-items: center;
+        color: white;
+        margin-right: 20px; /* Reduced margin */
+        margin-left: 5px;   /* Reduced margin */
+        font-size: smaller; /* Adjusts basket text/icon size */
+    }
+
+    .nav__basketCount {
+        margin-left: 5px;   /* Reduced margin */
+        margin-right: 0px;  /* Removed margin */
+    }
+}

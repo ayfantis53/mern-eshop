@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Checkout Page Styles
+   ========================================================================== */
+
+.checkout {
+    display: flex;             /* Uses Flexbox for layout */
+    padding: 20px;             /* Adds internal spacing around the content */
+    background-color: white; /* Sets the background color */
+    height: max-content;       /* Adjusts height based on content */
+}
+
+.checkout__ad {
+    width: 100%;               /* Makes the ad element take up the full width */
+    margin-bottom: 10px;       /* Adds space below the ad */
+}
+
+.checkout__title {
+    margin-right: 10px;        /* Adds space to the right of the title */
+    padding: 10px;             /* Adds internal padding */
+    border-bottom: 1px solid lightgrey; /* Adds a bottom border for visual separation */
+}
+
+.checkout__left {
+    display: flex;             /* Establishes a flex container */
+    flex-direction: column;    /* Stacks children vertically */
+}
+
+/*--------------------------------------------------------------------------
+  Responsive Media Query: Screens 800px and smaller
+  -------------------------------------------------------------------------- */
+@media screen and (max-width: 800px) {
+    .checkout {
+        display: flex;
+        padding: 10px;         /* Reduces padding on smaller screens */
+        background-color: white;
+        height: max-content;
+    }
+
+    .checkout__ad {
+        width: 70%;            /* Adjusts ad width for smaller viewports */
+        margin-bottom: 4px;    /* Reduces bottom margin */
+    }
+
+    .checkout__title {
+        margin-right: 10px;
+        padding: 10px;
+        border-bottom: 1px solid lightgrey;
+        font-size: small;      /* Decreases the font size */
+    }
+
+    .checkout__left {
+        display: flex;
+        flex-direction: column;
+        font-size: small;      /* Decreases the font size */
+    }
+
+    .checkout__right {
+        font-size: x-small;    /* Decreases the font size in the right section */
+    }
+}

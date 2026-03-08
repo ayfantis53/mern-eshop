@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Footer Page Component Styles
+   ========================================================================== */
+
+/* General Footer Styling */
+.footer {
+    padding-top: 1rem;              /* Top padding: 1rem (approx 16px) */
+    padding-bottom: 1.15rem;        /* Bottom padding: 1.15rem (approx 18.4px) for slightly more space below */
+    margin-top: 50px;               /* The margin-top property sets the space above an element. */
+}

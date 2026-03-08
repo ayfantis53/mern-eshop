@@ -1,0 +1,90 @@
+/* ==========================================================================
+   Checkout Product Component Styles
+   ========================================================================== */
+
+/* Container for the product item */
+.checkoutProduct {
+    display: flex;             /* Flexbox layout for horizontal alignment */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Container for product details (title, price, button) */
+.checkoutProduct__info {
+    padding-left: 20px;           /* Space between image and text */
+}
+
+/* Styled button within the product info */
+.checkoutProduct__info > button {
+    background: #ff9f00;          /* Amazon-style orange */
+    border-color: #a88734 #9c7e31 #846a29;
+    color: #111;
+    display: flex;
+    align-items: center;          /* Vertical center [2] */
+    justify-content: center;      /* Horizontal center [2] */
+    height: 30px;
+    padding: 0 20px;
+    box-sizing: border-box;       /* Includes padding/border in height [8, 9] */
+    border-radius: 0;
+    margin-top: 20px;
+    border: 1px solid;
+    transform: none;
+    box-shadow: 3px 4px 0 0 #c7d8ed; /* Subtle shadow [6] */
+    transition: background-color .3s, border-color .3s, color .3s; /* Smooth transition */
+}
+
+/* Hover state for the button */
+.checkoutProduct__info > button:hover {
+    background-color: #131921;    /* Dark blue */
+    color: white;
+    box-shadow: none;               /* Removes shadow on hover */
+}
+
+/* Product image styling */
+.checkoutProduct__image {
+    object-fit: contain;          /* Ensures image fits without stretching [7] */
+    width: 180px;
+    height: 180px;
+}
+
+/* Rating stars container */
+.checkoutProduct__rating {
+    display: flex;
+}
+
+/* Product title styling */
+.checkoutProduct__title {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+/*--------------------------------------------------------------------------
+  Responsive Media Query: Screens 800px and smaller
+  -------------------------------------------------------------------------- */
+@media screen and (max-width: 800px){
+    .checkoutProduct {
+        display: flex;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+    
+    .checkoutProduct__info {
+        padding-left: 8px;        /* Reduced padding for smaller screens [4] */
+        font-size: x-small;       /* Smaller font for mobile */
+    }
+    
+    checkoutProduct__info > button {
+        height: 20px;             /* Smaller button */
+        padding: 0 5px;
+        margin-top: 8px;
+        font-size: xx-small;      /* Smaller text on button */
+    }
+    
+    .checkoutProduct__image {
+        width: 80px;              /* Smaller image */
+        height: 50px;
+        margin-left: -8px;
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+}
