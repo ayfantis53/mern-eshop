@@ -1,7 +1,7 @@
 // project imports
 import './SubTotal.css';
 import { getBasketTotal } from '../../features/reducer';
-import { useStateValue } from '../../features/StateProvider';
+import { useStateValue  } from '../../features/StateProvider';
 
 
 /** ----------------------------------------------------------------------------------------

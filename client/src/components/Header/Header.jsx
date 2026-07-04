@@ -1,6 +1,6 @@
 // npm installs
-import { Link } from 'react-router-dom';
-import SearchIcon from '@mui/icons-material/Search';
+import { Link }       from 'react-router-dom';
+import SearchIcon     from '@mui/icons-material/Search';
 import StorefrontIcon from '@mui/icons-material/Storefront';
 import ShoppingBasketIcon from '@mui/icons-material/ShoppingBasket';
 

@@ -1,8 +1,8 @@
 // project imports
 import './Checkout.css';
 import { CheckoutProduct } from '../__index.js';
-import { SubTotal }        from '../../components/__index.js';
-import { useStateValue }   from "../../features/StateProvider";
+import { SubTotal        } from '../../components/__index.js';
+import { useStateValue   } from "../../features/StateProvider";
 
 
 
